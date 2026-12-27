@@ -224,6 +224,6 @@ LeadForge is licensed under the **Apache License 2.0 with a Commercial Use Restr
 
 * **Free for Personal Use**: Anyone is free to use, modify, run, and learn from LeadForge for personal, academic, research, and internal freelance client acquisition without fees.
 * **Commercial License Required**: Any commercial exploitation, including selling the software, offering it as a paid hosted SaaS/cloud service, or embedding it into a commercial enterprise product, **requires prior written commercial license approval** from the author:
-  **Tanmoy Majumder** (Contact via GitHub: [@Tcode-Motion](https://github.com/Tcode-Motion)).
+  **Tanmoy Majumder / GDL Technologies** (Contact via GitHub: [@Tcode-Motion](https://github.com/Tcode-Motion)).
 
 See the full [`LICENSE`](LICENSE) file for complete legal terms.
