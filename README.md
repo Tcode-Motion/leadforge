@@ -24,6 +24,21 @@ It automates the full client conversion lifecycle:
 3. **Engage** prospects with tailored conversion audit pitches, quotation delivery, and discovery call booking.
 4. **Manage** the entire pipeline across 5 native microservices running locally with **zero Docker requirements**.
 
+
+## Screenshots
+
+| Leads | Run | Writer | Reports |
+| :--- | :--- | :--- | :--- |
+| ![Leads page](screenshots/leads.png) | ![Run page](screenshots/run.png) | ![Writer page](screenshots/writer.png) | ![Reports page](screenshots/reports.png) |
+
+## Documentation
+
+- [START_HERE.md](START_HERE.md): the simple order, step by step.
+- [DASHBOARD.md](DASHBOARD.md): what every dashboard page does.
+- [docs/01-getting-started.md](docs/01-getting-started.md): getting started guide, with 9 more guides in [docs/](docs/).
+- [PIPELINE_FLOW.md](PIPELINE_FLOW.md): how the 7 stages connect.
+- [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md): ground rules and how secrets are handled.
+
 ---
 
 ## ⚡ 1-Line Automated Installation & Launch
@@ -61,8 +76,9 @@ LeadForge is engineered from the ground up to be ultra-lightweight, zero-Docker,
 ### Hardware & Software Prerequisites
 - **Python Version**: **Python 3.10, 3.11, 3.12, or 3.13** (64-bit).
 - **RAM**: Minimum **2 GB** (4 GB+ recommended if running Playwright browser automation).
-- **Storage**: ~250 MB free disk space.
+- **Storage**: ~250 MB free disk space. Note: the repo includes a prebuilt Windows scraper binary of about 58 MB (`1-find-google-maps-scraper/google-maps-scraper.exe`), so the first clone is large even on macOS, Linux and Termux, where the Python engine is used instead.
 - **Docker**: **NOT REQUIRED**. All 5 microservices run natively without containers.
+- **Full 7 tool path**: The native standalone mode above needs no Docker. The bundled server tools path in [START_HERE.md](START_HERE.md) Step 2 still uses Docker Desktop. Pick one path; the dashboard and lead finder run either way.
 
 ---
 
@@ -207,7 +223,7 @@ In full transparency, here is the exact verification status of all LeadForge fea
 LeadForge is licensed under the **Apache License 2.0 with a Commercial Use Restriction**:
 
 * **Free for Personal Use**: Anyone is free to use, modify, run, and learn from LeadForge for personal, academic, research, and internal freelance client acquisition without fees.
-* **Commercial License Required**: Any commercial exploitation—including selling the software, offering it as a paid hosted SaaS/cloud service, or embedding it into a commercial enterprise product—**requires prior written commercial license approval** from the author:
-  **Tanmoy Majumder / GDL Technologies** (Contact via GitHub: [@Tcode-Motion](https://github.com/Tcode-Motion)).
+* **Commercial License Required**: Any commercial exploitation, including selling the software, offering it as a paid hosted SaaS/cloud service, or embedding it into a commercial enterprise product, **requires prior written commercial license approval** from the author:
+  **Tanmoy Majumder** (Contact via GitHub: [@Tcode-Motion](https://github.com/Tcode-Motion)).
 
 See the full [`LICENSE`](LICENSE) file for complete legal terms.
