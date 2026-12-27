@@ -265,7 +265,7 @@ def sync_leads_into_apps():
                         {
                             "id": 1,
                             "message_type": 1,
-                            "content": f"Hello {lead['name']}, this is Tanmoy Majumder, an independent developer. We reviewed your business listing and prepared a personalized proposal to improve your online inquiries.",
+                            "content": f"Hello {lead['name']}, this is Tanmoy from GDL Technologies. We reviewed your business listing and prepared a personalized proposal to improve your online inquiries.",
                             "created_at": datetime.now().strftime("%I:%M %p"),
                         }
                     ],
@@ -1060,7 +1060,7 @@ def documenso_html(notice=""):
         </div>
         <div style="margin-bottom:16px;">
           <label style="font-size:0.85rem;color:var(--text-muted);display:block;margin-bottom:4px;">Scope of Work / Contract Summary</label>
-          <textarea name="content" rows="4" required placeholder="This Agreement is made between Tanmoy Majumder and the Client for website development, booking system integration, and automated customer follow-up services."></textarea>
+          <textarea name="content" rows="4" required placeholder="This Agreement is made between GDL Technologies and the Client for website development, booking system integration, and automated customer follow-up services."></textarea>
         </div>
         <div style="display:flex;justify-content:flex-end;gap:10px;">
           <button type="button" class="btn btn-secondary" onclick="document.getElementById('new-doc-modal').style.display='none'">Cancel</button>
